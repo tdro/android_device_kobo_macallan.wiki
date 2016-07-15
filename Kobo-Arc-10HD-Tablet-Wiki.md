@@ -1,5 +1,3 @@
-Kobo Arc 10HD Tablet Wiki 
-===
 Index
 ---
 
