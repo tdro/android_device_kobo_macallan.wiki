@@ -31,3 +31,23 @@ The system by default does not have the internal speaker and headset volumes set
 
 `alsa_amixer sset Speaker 31`  
 `alsa_amixer sset HP 31;`
+
+#### GPU Control
+
+The system has a 2D and 3D gpu that is controlled by a scaling governor called 'pod'. The scaling is sometimes slow. To select other frequencies, the GPUs have to be overridden. Overriding the GPU frequencies automatically disables the 'pod' governor.
+
+To get the available clock rates;  
+
+`cat /d/clock/c2bus/possible_rates`  
+`240000 300000 384000 468000 528000 564000 600000 (kHz)`  
+
+`cat /d/clock/c3bus/possible_rates`  
+`204000 252000 324000 408000 (kHz)`  
+
+To set override the GPU clocks;  
+
+`echo "1" > /sys/kernel/debug/clock/override.c2bus/state;`  
+`echo "600000000" > /sys/kernel/debug/clock/override.c2bus/rate;`  
+
+`echo "1" > /sys/kernel/debug/clock/override.c3bus/state;`  
+`echo "408000000" > /sys/kernel/debug/clock/override.c3bus/rate;`  
