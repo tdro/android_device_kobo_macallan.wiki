@@ -22,10 +22,10 @@ The system has a default FPS limit (30) to save battery power. Higher FPS is goo
 
 The touchscreen can be re-calibrated on demand. This re-aligns the sensor coordinates, and may mitigate some touch inaccuracies. The touchscreen is briefly disabled during calibration. To calibrate the touchscreen;
 
-#### Internal Volume
-
 `cat /sys/bus/i2c/drivers/fts_ts/1-0038/ftsclb;`  
 `cat /sys/bus/i2c/drivers/fts_ts/1-0038/ftsuniformity;`
+
+#### Internal Volume
 
 The system by default does not have the internal speaker and headset volumes set to their maximum output. The internal volume is not the android system volume but the low level audio output. To set both the headphone and speaker output to the maximum internal volume;
 
