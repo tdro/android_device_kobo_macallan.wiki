@@ -4,6 +4,7 @@ Index
 * [Description](#description)
 * [Features](#features)
 * [Bug List](#bug-list)
+* [Compilation](#compilation)
 * [Installation](#limitations)
 * [Upgrading](#upgrading)
 * [Tweaks](#tweaks)
