@@ -9,6 +9,22 @@ Index
 * [Upgrading](#upgrading)
 * [Tweaks](#tweaks)
 
+Description
+---
+
+#### Fstab Partition Map
+|     | `Mount Point` | `Type` | `Source`                                        |
+|:---:|:------------|:-----|:----------------------------------------------------|
+| `1` | `/recovery`   | `emmc` | `/dev/block/platform/sdhci-tegra.3/by-name/SOS` |
+| `2` | `/boot`       | `emmc` | `/dev/block/platform/sdhci-tegra.3/by-name/LNX` |
+| `3` | `/system`     | `ext4` | `/dev/block/platform/sdhci-tegra.3/by-name/APP` |
+| `4` | `/cache`      | `ext4` | `/dev/block/platform/sdhci-tegra.3/by-name/CAC` |
+| `5` | `/misc`       | `emmc` | `/dev/block/platform/sdhci-tegra.3/by-name/MSC` |
+| `6` | `/staging`    | `emmc` | `/dev/block/platform/sdhci-tegra.3/by-name/USP` |
+| `7` | `/metadata`   | `emmc` | `/dev/block/platform/sdhci-tegra.3/by-name/MDA` |
+| `8` | `/data`       | `ext4` | `/dev/block/platform/sdhci-tegra.3/by-name/UDA` |
+| `9` | `/sdcard`     | `vfat` | `/dev/block/platform/sdhci-tegra.0/by-num/p1`   |
+
 Issues
 ---
 #### Global Issues
