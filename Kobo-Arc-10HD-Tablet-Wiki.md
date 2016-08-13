@@ -3,7 +3,7 @@ Index
 
 * [Description](#description)
 * [Features](#features)
-* [Bug List](#bug-list)
+* [Issues](#issues)
 * [Compilation](#compilation)
 * [Installation](#limitations)
 * [Upgrading](#upgrading)
