@@ -9,6 +9,13 @@ Index
 * [Upgrading](#upgrading)
 * [Tweaks](#tweaks)
 
+Issues
+---
+* Random system lockup (potentially linked to WiFi drivers)
+* Smart cover partially enabled (does not sleep with covered, but wakes when uncovered)
+* Notification lights broken (don't currently have the source code to fix this)
+* Camera working but lacks compatibility (not every app works well with the camera)
+
 Tweaks
 ---
 
