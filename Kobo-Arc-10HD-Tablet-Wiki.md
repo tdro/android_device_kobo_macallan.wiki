@@ -12,7 +12,8 @@ Index
 Description
 ---
 
-#### Fstab Partition Map
+#### Fstab partition map
+
 |     | `Mount Point` | `Type` | `Source`                                        |
 |:---:|:------------|:-----|:----------------------------------------------------|
 | `1` | `/recovery`   | `emmc` | `/dev/block/platform/sdhci-tegra.3/by-name/SOS` |
@@ -24,6 +25,35 @@ Description
 | `7` | `/metadata`   | `emmc` | `/dev/block/platform/sdhci-tegra.3/by-name/MDA` |
 | `8` | `/data`       | `ext4` | `/dev/block/platform/sdhci-tegra.3/by-name/UDA` |
 | `9` | `/sdcard`     | `vfat` | `/dev/block/platform/sdhci-tegra.0/by-num/p1`   |
+
+#### Block partition map
+
+`SOS -> /dev/block/mmcblk0p1`  
+`DTB -> /dev/block/mmcblk0p2`  
+`LNX -> /dev/block/mmcblk0p3`  
+`APP -> /dev/block/mmcblk0p4`  
+`CAC -> /dev/block/mmcblk0p5`  
+`MSC -> /dev/block/mmcblk0p6`  
+`USP -> /dev/block/mmcblk0p7`  
+`MDA -> /dev/block/mmcblk0p8`  
+`UDA -> /dev/block/mmcblk0p9`  
+
+#### Proc partitions
+
+| `Size`     | `Source`                |
+|:-----------|:------------------------|
+| `15392768` | `mmcblk0`               | 
+| `8192`     | `mmcblk0p1 [/recovery]` | 
+| `4096`     | `mmcblk0p2`             | 
+| `8192`     | `mmcblk0p3 [/boot]`     |
+| `786432`   | `mmcblk0p4 [/system]`   | 
+| `524288`   | `mmcblk0p5 [/cache]`    | 
+| `2048`     | `mmcblk0p6 [/misc]`     | 
+| `32768`    | `mmcblk0p7 [/staging]`  | 
+| `2048`     | `mmcblk0p8 [/metadata]` |
+| `13993984` | `mmcblk0p9 [/data]`     |
+| `4096`     | `mmcblk0boot1`          |
+| `4096`     | `mmcblk0boot0`          |
 
 Issues
 ---
