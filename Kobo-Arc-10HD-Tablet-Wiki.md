@@ -9,6 +9,20 @@ Index
 * [Upgrading](#upgrading)
 * [Tweaks](#tweaks)
 
+Issues
+---
+#### Global Issues
+
+* Random system lockup (potentially linked to WiFi drivers)
+* Smart cover partially enabled (does not sleep with covered, wakes when uncovered, kernel controls this somewhere)
+* Notification lights broken (don't currently have the source code to fix this)
+* Camera working but lacks compatibility (not every app works well with the camera)
+
+#### App Related Issues
+
+* Google maps not working
+* Geekbench not working
+
 Description
 ---
 
@@ -54,20 +68,6 @@ Description
 | `13993984` | `mmcblk0p9 [/data]`     |
 | `4096`     | `mmcblk0boot1`          |
 | `4096`     | `mmcblk0boot0`          |
-
-Issues
----
-#### Global Issues
-
-* Random system lockup (potentially linked to WiFi drivers)
-* Smart cover partially enabled (does not sleep with covered, but wakes when uncovered)
-* Notification lights broken (don't currently have the source code to fix this)
-* Camera working but lacks compatibility (not every app works well with the camera)
-
-#### App Related Issues
-
-* Google maps not working
-* Geekbench not working
 
 Tweaks
 ---
