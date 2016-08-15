@@ -1,5 +1,5 @@
 Index
-***
+---
 
 * [Description](#description)
 * [Features](#features)
