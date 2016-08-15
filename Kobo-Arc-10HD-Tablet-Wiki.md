@@ -4,6 +4,7 @@ Index
 * [Description](#description)
 * [Features](#features)
 * [Issues](#issues)
+* [Todo](#todo)
 * [Compilation](#compilation)
 * [Installation](#limitations)
 * [Upgrading](#upgrading)
@@ -14,14 +15,25 @@ Issues
 #### Global Issues
 
 * Random system lockup (potentially linked to WiFi drivers)
-* Smart cover partially enabled (does not sleep with covered, wakes when uncovered, kernel controls this somewhere)
+* Smart cover partially enabled (does not sleep with covered, but wakes when uncovered, kernel controls this somewhere)
 * Notification lights broken (don't currently have the source code to fix this)
 * Camera working but lacks compatibility (not every app works well with the camera)
+* Lag in some animations (cpu/gpu/resolution problem) 
 
 #### App Related Issues
 
 * Google maps not working
 * Geekbench not working
+
+Todo
+----
+Optimize GPU frequencies
+Optimize CPU frequencies for new governor
+Fix miscellaneous battery calculations
+Application cleanup
+Make overclock optional (lower max starting frequency for any possible instability)
+Patch device name and build for google play compatibility (low priority)
+Enable Selinux (maybe not)
 
 Description
 ---
