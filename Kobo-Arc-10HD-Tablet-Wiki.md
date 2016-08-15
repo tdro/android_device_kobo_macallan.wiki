@@ -27,13 +27,13 @@ Issues
 
 Todo
 ----
-Optimize GPU frequencies
-Optimize CPU frequencies for new governor
-Fix miscellaneous battery calculations
-Application cleanup
-Make overclock optional (lower max starting frequency for any possible instability)
-Patch device name and build for google play compatibility (low priority)
-Enable Selinux (maybe not)
+* Optimize GPU frequencies  
+* Optimize CPU frequencies for new governor  
+* Fix miscellaneous battery calculations  
+* Application cleanup  
+* Make overclock optional (lower max starting frequency for any possible instability)  
+* Patch device name and build for google play compatibility (low priority)  
+* Enable Selinux (maybe not)  
 
 Description
 ---
