@@ -26,7 +26,7 @@ Issues
 * Geekbench not working
 
 Todo
-----
+---
 * Optimize GPU frequencies  
 * Optimize CPU frequencies for new governor  
 * Fix miscellaneous battery calculations  
