@@ -19,6 +19,7 @@ Issues
 * Notification lights broken (don't currently have the source code to fix this)
 * Camera working but lacks compatibility (not every app works well with the camera)
 * Lag in some animations (cpu/gpu/resolution problem) 
+* Screen wake up on charge (system trying to suspend indefinitely, but fails while charging)
 
 #### App Related Issues
 
