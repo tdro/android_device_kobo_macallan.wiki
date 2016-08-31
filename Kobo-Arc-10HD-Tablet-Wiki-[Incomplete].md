@@ -14,7 +14,8 @@ Issues
 ---
 #### Global Issues
 
-* Random system lockup (potentially linked to WiFi drivers)
+* <del> Random system lockup (potentially linked to WiFi drivers)
+* Random Kernel panic (device powers down on panic, didn't bother with this but I'd like to fix it)
 * Smart cover partially enabled (does not sleep with covered, but wakes when uncovered, kernel controls this somewhere)
 * Notification lights broken (don't currently have the source code to fix this)
 * Camera working but lacks compatibility (not every app works well with the camera)
@@ -23,15 +24,15 @@ Issues
 
 #### App Related Issues
 
+* <del> Geekbench not working
 * Google maps not working
-* Geekbench not working
 
 Todo
 ---
+* <del> Optimize CPU frequencies for new governor  
+* <del> Application cleanup
 * Optimize GPU frequencies  
-* Optimize CPU frequencies for new governor  
-* Fix miscellaneous battery calculations  
-* Application cleanup  
+* Fix miscellaneous battery calculations 
 * Make overclock optional (lower max starting frequency for any possible instability)  
 * Patch device name and build for google play compatibility (low priority)  
 * Enable Selinux (maybe not)  
