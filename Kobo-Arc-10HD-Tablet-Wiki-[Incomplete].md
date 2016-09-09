@@ -15,7 +15,6 @@ Issues
 #### Global Issues
 
 * <del> Random system lockup (potentially linked to WiFi drivers)
-* Random Kernel panic (device powers down on panic, didn't bother with this but I'd like to fix it)
 * Smart cover partially enabled (does not sleep with covered, but wakes when uncovered, kernel controls this somewhere)
 * Notification lights broken (don't currently have the source code to fix this)
 * Camera working but lacks compatibility (not every app works well with the camera)
