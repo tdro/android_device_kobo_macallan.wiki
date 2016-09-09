@@ -17,7 +17,7 @@ Issues
 * <del> Random system lockup (potentially linked to WiFi drivers)
 * Smart cover partially enabled (does not sleep with covered, but wakes when uncovered, kernel controls this somewhere)
 * Notification lights broken (don't currently have the source code to fix this)
-* Sometimes screen wake up on charge (system trying to suspend indefinitely, but fails while charging)
+* Sometimes screen constantly wakes up during charge (system trying to suspend indefinitely, but fails while charging)
 * Camera working but lacks compatibility (not every app works well with the camera)
 * Lag in some animations (cpu/gpu/resolution problem) 
 
