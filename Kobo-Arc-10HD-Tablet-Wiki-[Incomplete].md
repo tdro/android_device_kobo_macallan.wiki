@@ -14,7 +14,7 @@ Issues
 ---
 #### Global Issues
 
-* Random system lockup
+* Random system lockup (testing fix)
 * Smart cover partially enabled (does not sleep with covered, but wakes when uncovered, kernel controls this somewhere)
 * Notification lights broken (don't currently have the source code to fix this)
 * Sometimes screen constantly wakes up during charge (system trying to suspend indefinitely, but fails while charging)
