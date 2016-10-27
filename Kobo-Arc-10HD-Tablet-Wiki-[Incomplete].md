@@ -126,3 +126,7 @@ To set override the GPU clocks;
 
 `echo "1" > /sys/kernel/debug/clock/override.c3bus/state;`  
 `echo "408000000" > /sys/kernel/debug/clock/override.c3bus/rate;`  
+
+#### EMMC Frequency Control
+
+#### CPU Cluster Control
