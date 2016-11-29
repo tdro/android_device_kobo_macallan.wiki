@@ -144,6 +144,22 @@ To set override the GPU clocks;
 `echo "1" > /sys/kernel/debug/clock/override.c3bus/state;`  
 `echo "408000000" > /sys/kernel/debug/clock/override.c3bus/rate;`  
 
-#### EMMC Frequency Control
-
 #### CPU Cluster Control
+
+The system has two CPU clusters that are utilized under different conditions. The "G" cluster is the general CPU cluster that includes 4 cores utilizing a large range of frequencies. The "LP" cluster is the low power cluster that consists of a 5th low power shadow core utilizing a select range of frequencies. The "LP" cluster is responsible for flat lining that battery usage, and can allow the system to have almost no battery drain.
+
+To view the active cluster;
+
+`cat /sys/kernel/cluster/active`  
+
+To set the "LP" cluster;
+
+`echo "0" > /sys/devices/system/cpu/cpuquiet/tegra_cpuquiet/enable;`  
+`echo "0" > /sys/devices/system/cpu/cpu1/online;`  
+`echo "0" > /sys/devices/system/cpu/cpu2/online;`  
+`echo "0" > /sys/devices/system/cpu/cpu3/online;`  
+`echo "LP" > /sys/kernel/cluster/active;`  
+
+To switch back to the "G" cluster, online any of the offline cores to remove the low power condition or re-enable the hotplugging driver.
+
+#### EMMC Frequency Control
