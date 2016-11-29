@@ -13,9 +13,9 @@ Index
 
 Downloads
 ---
-[Unofficial Cyanogenmod Zips](https://goo.gl/aQ7tZO "Kobo Arc 10HD Downloads")  
-[Recovery Images](https://goo.gl/aQ7tZO "Recovery Images")  
-[Kernel Images](https://drive.google.com/drive/folders/0B8xqah4yAiuNaXU5ODd0RkNuaUk "Kernel Images")
+[Unofficial Cyanogenmod Zips](https://goo.gl/aQ7tZO "Cyanogenmod Downloads")  
+[Recovery Zips](https://goo.gl/IYpzio "Recovery Zips Download")  
+[Kernel Zips](https://goo.gl/j4w5nH "Kernel Zips Download")
 
 Issues
 ---
