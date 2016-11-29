@@ -4,11 +4,18 @@ Index
 * [Description](#description)
 * [Features](#features)
 * [Issues](#issues)
+* [Downloads](#downloads)
 * [Todo](#todo)
 * [Compilation](#compilation)
 * [Installation](#limitations)
 * [Upgrading](#upgrading)
 * [Tweaks](#tweaks)
+
+Downloads
+---
+[Unofficial Cyanogenmod Zips](https://goo.gl/aQ7tZO "Kobo Arc 10HD Downloads")
+[Recovery Images](https://goo.gl/aQ7tZO "Recovery Images")
+[Kernel Images](https://drive.google.com/drive/folders/0B8xqah4yAiuNaXU5ODd0RkNuaUk "Kernel Images")
 
 Issues
 ---
@@ -30,7 +37,8 @@ Issues
 
 Todo
 ---
-* <del> Optimize CPU frequencies for new governor  
+* <del> Optimize CPU frequencies for new governor
+* <del> Fix video stuttering
 * <del> Application cleanup
 * Optimize GPU frequencies  
 * Fix miscellaneous battery calculations 
