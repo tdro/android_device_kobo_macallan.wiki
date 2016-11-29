@@ -92,6 +92,14 @@ Description
 | `4096`     | `mmcblk0boot1`          |
 | `4096`     | `mmcblk0boot0`          |
 
+#### Boot & device tree binary partition hashes
+
+| `md5sum`                         | `Block partion`         |
+|:---------------------------------|:------------------------|
+|`8c39c9dc4470e30168855c02c5b72c8f`|`/dev/block/mmcblk0boot0`|  
+|`89a89de78c55d96c17142ec36ebf3785`|`/dev/block/mmcblk0boot1`|
+|`69c4d120061122b7863fb960712f8495`|`/dev/block/mmcblk0p2`   |
+
 Tweaks
 ---
 
