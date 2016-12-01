@@ -17,6 +17,9 @@ Downloads
 [Recovery Zips](https://goo.gl/IYpzio "Recovery Zips Download")  
 [Kernel Zips](https://goo.gl/j4w5nH "Kernel Zips Download")
 
+Last System Version:**cm-12.1.1-20160827-UNOFFICIAL-macallan.zip**
+Last Kernel Version:**cm-kobo-10hd-kernel-r7.zip**
+
 Issues
 ---
 #### Global Issues
