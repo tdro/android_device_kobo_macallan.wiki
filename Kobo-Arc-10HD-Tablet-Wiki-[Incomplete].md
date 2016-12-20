@@ -19,6 +19,7 @@ Downloads
 
 Last System Version: **cm-12.1.1-20160827-UNOFFICIAL-macallan.zip**  
 Last Kernel Version: **cm-kobo-10hd-kernel-r8.zip**
+Other: [DRM Fix Download](http://forum.xda-developers.com/showpost.php?p=69546758&postcount=352 "DRM Fix")
 
 Issues
 ---
