@@ -41,13 +41,13 @@ Issues
 
 Todo
 ---
+* Google play compatibility (currently investigating)
 * <del> Optimize CPU frequencies for new governor
 * <del> Fix video stuttering
 * <del> Application cleanup
 * Optimize GPU frequencies  
 * Fix miscellaneous battery calculations 
-* Make overclock optional (lower max starting frequency for any possible instability)  
-* Patch device name and build for google play compatibility (low priority)  
+* Make overclock optional (lower max starting frequency for any possible instability)    
 * Enable Selinux (maybe not)  
 
 Description
