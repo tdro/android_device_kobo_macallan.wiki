@@ -47,7 +47,7 @@ Todo
 * <del> Application cleanup
 * Optimize GPU frequencies  
 * Fix miscellaneous battery calculations 
-* Make overclock optional (lower max starting frequency for any possible instability)    
+<del> * Make overclock optional (soft limit on max frequency, reduces heating)    
 * Enable Selinux (maybe not)  
 
 Description
