@@ -46,8 +46,8 @@ Todo
 * <del> Fix video stuttering
 * <del> Application cleanup
 * Optimize GPU frequencies  
-* Fix miscellaneous battery calculations 
-<del> * Make overclock optional (soft limit on max frequency, reduces heating)    
+* Fix miscellaneous battery calculations  
+* <del> Make overclock optional (soft limit on max frequency, reduces heating)    
 * Enable Selinux (maybe not)  
 
 Description
