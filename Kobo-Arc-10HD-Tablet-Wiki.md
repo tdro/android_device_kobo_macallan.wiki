@@ -27,6 +27,7 @@ Issues
 
 * <del> Random system lockup
 * <del> DRM module not working correctly
+* VPN service not working
 * Smart cover partially enabled (does not sleep with covered, but wakes when uncovered, kernel controls this somewhere)
 * Notification lights broken (don't currently have the source code to fix this)
 * Sometimes screen constantly wakes up during charge (system trying to suspend indefinitely, but fails while charging)
@@ -41,7 +42,7 @@ Issues
 
 Todo
 ---
-* Google play compatibility (currently investigating)
+* <del> Google play compatibility (autogen build.prop file was not correct)
 * <del> Optimize CPU frequencies for new governor
 * <del> Fix video stuttering
 * <del> Application cleanup
