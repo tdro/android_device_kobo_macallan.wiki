@@ -27,7 +27,7 @@ Issues
 
 * <del> Random system lockup
 * <del> DRM module not working correctly
-* VPN service not working
+* <del> VPN service not working (kernel missing vpn uid routing, patch forthcoming)
 * Smart cover partially enabled (does not sleep with covered, but wakes when uncovered, kernel controls this somewhere)
 * Notification lights broken (don't currently have the source code to fix this)
 * Sometimes screen constantly wakes up during charge (system trying to suspend indefinitely, but fails while charging)
