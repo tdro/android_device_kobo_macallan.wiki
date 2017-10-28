@@ -13,13 +13,14 @@ Index
 
 Downloads
 ---
-[Unofficial Cyanogenmod Zips](https://goo.gl/aQ7tZO "Cyanogenmod Downloads")  
-[Recovery Zips](https://goo.gl/IYpzio "Recovery Zips Download")  
-[Kernel Zips](https://goo.gl/j4w5nH "Kernel Zips Download")
 
-Last System Version: **cm-12.1.1-20160827-UNOFFICIAL-macallan.zip**  
-Last Kernel Version: **cm-kobo-10hd-kernel-r8.zip**  
-Other: [DRM Fix Download](http://forum.xda-developers.com/showpost.php?p=69546758&postcount=352 "DRM Fix")
+**Last System Version**: cm-12.1.1-20160827-UNOFFICIAL-macallan.zip  
+**Last Kernel Version**: [cm-kobo-10hd-kernel-r9.zip](https://github.com/tdro/android_kernel_kobo_macallan/releases "Kernel Zips Download Latest")  
+**Other**: [drm patch download](https://forum.xda-developers.com/attachment.php?attachmentid=3933299&d=1478889260 "DRM Patch Download") [(forum post)](http://forum.xda-developers.com/showpost.php?p=69546758&postcount=352 "DRM Patch Forum Post")
+
+[**Unofficial Cyanogenmod Zips**](https://goo.gl/aQ7tZO "Cyanogenmod Downloads")  
+[**Recovery Zips**](https://goo.gl/IYpzio "Recovery Zips Download")  
+[**Kernel Zips**](https://goo.gl/j4w5nH "Kernel Zips Download")  
 
 Issues
 ---
@@ -46,9 +47,9 @@ Todo
 * <del> Optimize CPU frequencies for new governor
 * <del> Fix video stuttering
 * <del> Application cleanup
+* <del> Make overclock optional (soft limit on max frequency, reduces heating)
 * Optimize GPU frequencies  
 * Fix miscellaneous battery calculations  
-* <del> Make overclock optional (soft limit on max frequency, reduces heating)    
 * Enable Selinux (maybe not)  
 
 Description
