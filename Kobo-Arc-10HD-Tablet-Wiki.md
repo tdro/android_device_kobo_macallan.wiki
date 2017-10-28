@@ -16,10 +16,11 @@ Downloads
 
 **Last System Version**: cm-12.1.1-20160827-UNOFFICIAL-macallan.zip  
 **Last Kernel Version**: [cm-kobo-10hd-kernel-r9.zip](https://github.com/tdro/android_kernel_kobo_macallan/releases "Kernel Zips Download Latest")  
+**Last Recovery Version**: [cm-kobo-10hd-twrp-3.0.2.0-r2.img](https://github.com/tdro/kobo_macallan_ramdisk_recovery/releases "Kernel Zips Download Latest")  
 **Other**: [drm patch download](https://forum.xda-developers.com/attachment.php?attachmentid=3933299&d=1478889260 "DRM Patch Download") [(forum post)](http://forum.xda-developers.com/showpost.php?p=69546758&postcount=352 "DRM Patch Forum Post")
 
 [**Unofficial Cyanogenmod Zips**](https://goo.gl/aQ7tZO "Cyanogenmod Downloads")  
-[**Recovery Zips**](https://goo.gl/IYpzio "Recovery Zips Download")  
+[**Recovery Images**](https://goo.gl/IYpzio "Recovery Images Download")  
 [**Kernel Zips**](https://goo.gl/j4w5nH "Kernel Zips Download")  
 
 Issues
@@ -167,5 +168,3 @@ To set the "LP" cluster;
 `echo "LP" > /sys/kernel/cluster/active;`  
 
 To switch back to the "G" cluster, online any of the offline cores to remove the low power condition or re-enable the hotplugging driver.
-
-#### EMMC Frequency Control
