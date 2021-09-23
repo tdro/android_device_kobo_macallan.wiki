@@ -19,9 +19,10 @@ Downloads
 **Last Recovery Version**: [cm-kobo-10hd-twrp-3.0.2.0-r2.img](https://github.com/tdro/kobo_macallan_ramdisk_recovery/releases "Kernel Zips Download Latest")  
 **Other**: [drm patch download](https://forum.xda-developers.com/attachment.php?attachmentid=3933299&d=1478889260 "DRM Patch Download") [(forum post)](http://forum.xda-developers.com/showpost.php?p=69546758&postcount=352 "DRM Patch Forum Post")
 
-[**Unofficial Cyanogenmod Zips**](https://goo.gl/aQ7tZO "Cyanogenmod Downloads")  
-[**Recovery Images**](https://goo.gl/IYpzio "Recovery Images Download")  
-[**Kernel Zips**](https://goo.gl/j4w5nH "Kernel Zips Download")  
+[**Unofficial Cyanogenmod Zips**](https://drive.google.com/drive/folders/0B8xqah4yAiuNbHJ4blZkYWhIQlk?resourcekey=0-xPufAxVD7LFqp4S2GJLYRA "Cyanogenmod Downloads")  
+[**Recovery Images**](https://drive.google.com/drive/folders/0B8xqah4yAiuNR01saXRfamtvUmc?resourcekey=0-E_AV4NOxIbkd95b4n2GejA "Recovery Images Download")  
+[**Kernel Zips**](https://drive.google.com/drive/folders/0B8xqah4yAiuNaXU5ODd0RkNuaUk?resourcekey=0-rk5uPYaDzPDhfzrAvHqWnw "Kernel Zips Download")  
+[**Original ROM**](https://drive.google.com/drive/folders/0B23q8dGGKNeqNExkU25NWlVCMkk?resourcekey=0-7zwOluC0-srnAm4WoPnNlg "Original ROM")
 
 Issues
 ---
